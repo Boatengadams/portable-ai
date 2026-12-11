@@ -1,6 +1,11 @@
 # BAGS Portable AI
 
 **Claude Code + Codex on a USB stick — for any Linux, Windows or Mac.**
+
+[![Watch the demo: 6 AI agents built an app in 106 seconds, from one USB stick](https://img.youtube.com/vi/kbXb7JA9kV8/hqdefault.jpg)](https://youtu.be/kbXb7JA9kV8)
+
+▶ **[Watch the demo on YouTube](https://youtu.be/kbXb7JA9kV8)** (2 min) · **[60-second Short](https://youtube.com/shorts/GmcMDLNJ5Uw)**
+
 Plug in, run one command, pick **Claude**, **Codex**, or **Team** (both working together), pick a saved login, and work in the folder you're in.
 
 > Project by BAGSGRAPHICS — 2026
