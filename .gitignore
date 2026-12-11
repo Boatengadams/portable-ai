@@ -1,0 +1,9 @@
+# Never publish logins or downloaded runtimes
+vault/
+runtime/
+node_modules/
+brag-output/
+.superpowers/
+.hyperframes/
+*.enc
+*.bak
